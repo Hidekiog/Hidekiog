@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="./banner.gif" alt="resenhada" width="720">
+<img src="./banner.gif" alt="opas" width="720">
 
-<p><i>apenas diversão</i></p>
+<p><i>alerta de resenha</i></p>
 
-<img src="https://skillicons.dev/icons?i=rust,py,cs,cpp,js&theme=dark" alt="Rust, Python, C#, C++ e JavaScript" height="40">
+<img src="./badges.svg" alt="Rust, Python, C#, C++ e JavaScript">
 
 <br><br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hidekiog&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="uso saporraq" width="360">
+<img src="./langs.svg" alt="usso esse carai aq" width="420">
 
 </div>
