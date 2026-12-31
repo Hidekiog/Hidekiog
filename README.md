@@ -2,7 +2,7 @@
 
 <img src="./banner.gif" alt="opas" width="720">
 
-<p><i>alerta de resenha</i></p>
+<p><i>chucrutes resenha</i></p>
 
 <img src="./badges.svg" alt="Rust, Python, C#, C++ e JavaScript">
 
