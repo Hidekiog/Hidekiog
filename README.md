@@ -8,6 +8,6 @@
 
 <br><br>
 
-<img src="./langs.svg" alt="usso esse carai aq" width="420">
+<img src="./langs.svg?v=2" alt="usso esse carai aq" width="420">
 
 </div>
