@@ -2,12 +2,12 @@
 
 <img src="./banner.gif" alt="resenhada" width="720">
 
-<p><i>alerta de resenha</i></p>
+<p><i>apenas diversão</i></p>
 
-<img src="https://img.shields.io/badge/Rust-8C6A5D?style=flat-square&logo=rust&logoColor=white" alt="Rust" height="24">
-<img src="https://img.shields.io/badge/Python-5A7A96?style=flat-square&logo=python&logoColor=white" alt="Python" height="24">
-<img src="https://img.shields.io/badge/C%23-7A6C94?style=flat-square&logo=dotnet&logoColor=white" alt="C#" height="24">
-<img src="https://img.shields.io/badge/C%2B%2B-55708F?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" height="24">
-<img src="https://img.shields.io/badge/JavaScript-8F8455?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" height="24">
+<img src="https://skillicons.dev/icons?i=rust,py,cs,cpp,js&theme=dark" alt="Rust, Python, C#, C++ e JavaScript" height="40">
+
+<br><br>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hidekiog&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="uso saporraq" width="360">
 
 </div>
